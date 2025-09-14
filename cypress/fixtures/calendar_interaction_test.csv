@@ -1,0 +1,5 @@
+Data;Tipo;Valor;Descrição;Casa de Apostas;Tipo de Aposta;Odd
+2024-07-04T12:00:00.000Z;DEPOSIT;500;Depósito;Betano;;
+2024-07-10T15:00:00.000Z;WIN;20;Win Jogo A;Betano;ML;1.5
+2024-07-10T18:00:00.000Z;LOSS;15;Loss Jogo B;Pinnacle;ML;2.0
+2024-07-22T10:00:00.000Z;WIN;50;Win Jogo C;Bet365;Over 2.5;1.8

@@ -1,0 +1,6 @@
+
+Data;Tipo;Valor;Descrição;Casa de Apostas;Tipo de Aposta;Odd
+2024-02-15T12:00:00.000Z;DEPOSIT;1000;Depósito inicial;Bet365;;
+2024-02-20T12:00:00.000Z;WIN;50;Aposta em Futebol;Bet365;Over 2.5;2.0
+2024-03-05T14:00:00.000Z;LOSS;25;Aposta em Tênis;Pinnacle;Moneyline;1.85
+2024-03-10T18:30:00.000Z;WIN;100;Aposta em Basquete;Betano;Handicap;1.5
